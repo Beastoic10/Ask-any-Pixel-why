@@ -29,7 +29,7 @@ const GROUPS = {
     rounds: [[node('write the layout as GDSII', 'gds'), node('and two damaged ones', 'sabotage')], [py('KLayout: 40 rules', 'verify/lvs.py', 'drc'), py('KLayout: same circuit', 'verify/lvs.py', 'lvs'), { ...py('KLayout: a cut wire must be found', 'verify/lvs.py', 'lvs', 'build/cut.gds'), fails: true }, { ...py('KLayout: a short circuit must be found', 'verify/lvs.py', 'lvs', 'build/short.gds'), fails: true }]],
     after: () => { for (const f of ['cut', 'short']) rmSync(`build/${f}.gds`, { force: true }); },
   },
-  page: { rounds: [[{ title: 'build the single file', cmd: process.execPath, args: ['web/bundle.mjs'] }], [node('the page in Chrome (needs Playwright)', 'page'), { ...node('the single file, from disk', 'page'), env: { PAGE: new URL('../because.html', import.meta.url).href } }]] },
+  page: { rounds: [[{ title: 'build the single file', cmd: process.execPath, args: ['web/bundle.mjs'] }], [node('the page in Chrome (needs Playwright)', 'page'), { ...node('the single file, from disk', 'page'), env: { PAGE: new URL('../ask-any-pixel-why.html', import.meta.url).href } }]] },
   proof: { rounds: [[py('riscv-formal, and the proof for programs of any length', 'verify/formal/run.py')]] },
 };
 

@@ -19,4 +19,4 @@ function start() {
 const page = read('web/index.html'), swap = (s, a, b) => { if (s.split(a).length !== 2) throw new Error(`expected once: ${a}`); return s.replace(a, () => b); };
 let out = swap(page, '<link rel="stylesheet" href="style.css">', `<style>\n${read('web/style.css')}</style>`);
 out = swap(out, '<script type="module" src="src/app.js"></script>', `${files.map(([n, t]) => `<script type="text/plain" data-file="${n}">${t}</script>`).join('\n')}\n<script>${start}\nstart();</script>`);
-writeFileSync(join(root, 'because.html'), out); console.log(`because.html: ${(out.length / 1e6).toFixed(2)} MB, ${list.length} modules (${list.join(', ')})`);
+writeFileSync(join(root, 'ask-any-pixel-why.html'), out); console.log(`ask-any-pixel-why.html: ${(out.length / 1e6).toFixed(2)} MB, ${list.length} modules (${list.join(', ')})`);

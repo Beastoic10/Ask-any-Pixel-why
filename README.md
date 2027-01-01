@@ -1,4 +1,6 @@
-# Because
+# Ask any pixel why
+
+**[Open it in your browser](https://beastoic10.github.io/Ask-any-Pixel-why/)**. There is nothing to install.
 
 ![Snake running on the small computer, with its chip drawn beside it](docs/screenshot.png)
 
@@ -19,7 +21,6 @@ at work, down to single wires.
   four layers of metal, placed and connected by a program in this folder.
 - The page simulates those gates. There is no processor emulator in it.
 - The programs are compiled in the page, by a C compiler in this folder. You can change them.
-
 
 It needs a browser with WebAssembly, and WebGL2 for the drawing of the chip. It was tested in Chrome 159,
 Edge 159 and Firefox 162, the first two automatically.
@@ -95,7 +96,7 @@ src/       the computer and the page
 programs/  Snake, Bricks, the maze, Mandelbrot and Life, in C
 pnr/       places the gates and connects them
 verify/    the checks
-web/       the page, its style, a small server, and the script that makes because.html
+web/       the page, its style, a small server, and the script that makes ask-any-pixel-why.html
 build/     the finished layout (layout.json, because.gds) and files the checks make
 ```
 

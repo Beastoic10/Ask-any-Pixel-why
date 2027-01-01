@@ -340,21 +340,21 @@
  },
  "page": {
   "ok": true,
-  "when": "2027-01-01 08:05 UTC",
-  "seconds": 37,
+  "when": "2027-01-01 08:25 UTC",
+  "seconds": 41.3,
   "parts": [
    {
     "title": "build the single file",
     "ok": true,
     "seconds": 0.1,
     "lines": [
-     "because.html: 0.94 MB, 13 modules (hdl.js, cpu.js, layout.js, palette.js, render.js, sim.js, cc.js, history.js, why.js, tell.js, gates.js, worker.js, app.js)"
+     "ask-any-pixel-why.html: 0.94 MB, 13 modules (hdl.js, cpu.js, layout.js, palette.js, render.js, sim.js, cc.js, history.js, why.js, tell.js, gates.js, worker.js, app.js)"
     ]
    },
    {
     "title": "the page in Chrome (needs Playwright)",
     "ok": true,
-    "seconds": 37,
+    "seconds": 41.2,
     "lines": [
      "72 checks right, 0 wrong"
     ]
@@ -362,7 +362,7 @@
    {
     "title": "the single file, from disk",
     "ok": true,
-    "seconds": 34.9,
+    "seconds": 36.8,
     "lines": [
      "63 checks right, 0 wrong"
     ]

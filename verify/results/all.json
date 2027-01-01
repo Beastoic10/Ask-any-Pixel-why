@@ -1,0 +1,394 @@
+{
+ "chip": {
+  "ok": true,
+  "when": "2027-01-01 03:11 UTC",
+  "seconds": 9,
+  "parts": [
+   {
+    "title": "random instructions, seed and count 1 20000",
+    "ok": true,
+    "seconds": 2.2,
+    "lines": [
+     "ok 20000 random instructions, 10847 traps, 87 bus faults; 1131 checked gate by gate ( 29547375 net comparisons)"
+    ]
+   },
+   {
+    "title": "official RISC-V tests",
+    "ok": true,
+    "seconds": 2.2,
+    "lines": [
+     "45 of 45 official tests pass on the gates, 14974 cycles"
+    ]
+   },
+   {
+    "title": "gate level, cycles 40",
+    "ok": true,
+    "seconds": 9,
+    "lines": [
+     "values: 21663 nets compared with look() in each of 40 cycles, 0 differences (left out: 2352 that carry the clock, 2044 register outputs, which have moved on by then)",
+     "threads: 271 pixels, 1469 instructions, 3055 legs, 23063 hops between gates; 0 not connected, 22283 forced by that input, 0 instructions needed a path by wiring only, 0 without a path; 8.4 ms each",
+     "lines: 20514 points, 0 stretches not on a wire of the net",
+     "slow motion: 40 cycles, 0 with a net that disagrees; 2696 switches a cycle on average, 6931 at most, longest 88 gate delays, 8 ms each"
+    ]
+   },
+   {
+    "title": "time travel",
+    "ok": true,
+    "seconds": 5.1,
+    "lines": [
+     "snake: 43 jumps, 0 wrong; rewound to frame 350 and played on: identical; replayed on a spare chip: identical; 1.3 MB for 700 frames",
+     "bricks: 43 jumps, 0 wrong; rewound to frame 350 and played on: identical; replayed on a spare chip: identical; 1.3 MB for 700 frames",
+     "maze: 10 jumps, 0 wrong; rewound to frame 45 and played on: identical; replayed on a spare chip: identical; 3.4 MB for 90 frames",
+     "life: 6 jumps, 0 wrong; rewound to frame 30 and played on: identical; replayed on a spare chip: identical; 0.8 MB for 60 frames"
+    ]
+   }
+  ]
+ },
+ "compiler": {
+  "ok": true,
+  "when": "2027-01-01 03:12 UTC",
+  "seconds": 34.1,
+  "total": "10,000 random programs, each compiled twice: 0 differences from Clang",
+  "parts": [
+   {
+    "title": "what it must refuse",
+    "ok": true,
+    "seconds": 0.7,
+    "lines": [
+     "23 programs to refuse, 24 small ones to run twice, 0 wrong"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 201 1250",
+    "ok": true,
+    "seconds": 28.9,
+    "lines": [
+     "seed 201: 1250 programs x 2 settings, 0 mismatches; 17.9M gate-level cycles, 543569 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 202 1250",
+    "ok": true,
+    "seconds": 27.9,
+    "lines": [
+     "seed 202: 1250 programs x 2 settings, 0 mismatches; 16.7M gate-level cycles, 540506 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 203 1250",
+    "ok": true,
+    "seconds": 27.5,
+    "lines": [
+     "seed 203: 1250 programs x 2 settings, 0 mismatches; 14.6M gate-level cycles, 541042 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 204 1250",
+    "ok": true,
+    "seconds": 34.1,
+    "lines": [
+     "seed 204: 1250 programs x 2 settings, 0 mismatches; 31.4M gate-level cycles, 544834 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 205 1250",
+    "ok": true,
+    "seconds": 29,
+    "lines": [
+     "seed 205: 1250 programs x 2 settings, 0 mismatches; 18.2M gate-level cycles, 545888 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 206 1250",
+    "ok": true,
+    "seconds": 32.7,
+    "lines": [
+     "seed 206: 1250 programs x 2 settings, 0 mismatches; 28.0M gate-level cycles, 544246 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 207 1250",
+    "ok": true,
+    "seconds": 31,
+    "lines": [
+     "seed 207: 1250 programs x 2 settings, 0 mismatches; 21.6M gate-level cycles, 549361 instructions emitted"
+    ]
+   },
+   {
+    "title": "against Clang, seed and count 208 1250",
+    "ok": true,
+    "seconds": 28.1,
+    "lines": [
+     "seed 208: 1250 programs x 2 settings, 0 mismatches; 18.8M gate-level cycles, 544311 instructions emitted"
+    ]
+   }
+  ]
+ },
+ "steps": {
+  "ok": true,
+  "when": "2027-01-01 03:11 UTC",
+  "seconds": 3.8,
+  "total": "75,240 steps worked out again from the source text: 0 wrong, 0 that mix two moments, 292 that cannot be checked this way. 384,000 times what wrote a value, 79,138 times where it came from, 23,215 times what let it run: 0 wrong",
+  "parts": [
+   {
+    "title": "steps of answers, seed, programs, samples 31 40 200",
+    "ok": true,
+    "seconds": 3.8,
+    "lines": [
+     "seed 31 optimised    : steps 5704 right 0 wrong 0 mixed 23 not checkable | writers 32000 right 0 wrong | origins 6037 right 0 wrong | branches 1955 right 0 wrong",
+     "seed 31 not optimised: steps 6189 right 0 wrong 0 mixed 19 not checkable | writers 32000 right 0 wrong | origins 6466 right 0 wrong | branches 1852 right 0 wrong"
+    ]
+   },
+   {
+    "title": "steps of answers, seed, programs, samples 32 40 200",
+    "ok": true,
+    "seconds": 3.7,
+    "lines": [
+     "seed 32 optimised    : steps 5902 right 0 wrong 0 mixed 44 not checkable | writers 32000 right 0 wrong | origins 6202 right 0 wrong | branches 1963 right 0 wrong",
+     "seed 32 not optimised: steps 6606 right 0 wrong 0 mixed 45 not checkable | writers 32000 right 0 wrong | origins 6915 right 0 wrong | branches 1823 right 0 wrong"
+    ]
+   },
+   {
+    "title": "steps of answers, seed, programs, samples 33 40 200",
+    "ok": true,
+    "seconds": 3.8,
+    "lines": [
+     "seed 33 optimised    : steps 5573 right 0 wrong 0 mixed 26 not checkable | writers 32000 right 0 wrong | origins 5843 right 0 wrong | branches 1926 right 0 wrong",
+     "seed 33 not optimised: steps 6322 right 0 wrong 0 mixed 27 not checkable | writers 32000 right 0 wrong | origins 6659 right 0 wrong | branches 1728 right 0 wrong"
+    ]
+   },
+   {
+    "title": "steps of answers, seed, programs, samples 34 40 200",
+    "ok": true,
+    "seconds": 3.6,
+    "lines": [
+     "seed 34 optimised    : steps 6001 right 0 wrong 0 mixed 13 not checkable | writers 32000 right 0 wrong | origins 6425 right 0 wrong | branches 2045 right 0 wrong",
+     "seed 34 not optimised: steps 6624 right 0 wrong 0 mixed 18 not checkable | writers 32000 right 0 wrong | origins 6869 right 0 wrong | branches 1904 right 0 wrong"
+    ]
+   },
+   {
+    "title": "steps of answers, seed, programs, samples 35 40 200",
+    "ok": true,
+    "seconds": 2.9,
+    "lines": [
+     "seed 35 optimised    : steps 6237 right 0 wrong 0 mixed 13 not checkable | writers 32000 right 0 wrong | origins 6570 right 0 wrong | branches 2134 right 0 wrong",
+     "seed 35 not optimised: steps 6941 right 0 wrong 0 mixed 18 not checkable | writers 32000 right 0 wrong | origins 7219 right 0 wrong | branches 1938 right 0 wrong"
+    ]
+   },
+   {
+    "title": "steps of answers, seed, programs, samples 36 40 200",
+    "ok": true,
+    "seconds": 3.1,
+    "lines": [
+     "seed 36 optimised    : steps 6123 right 0 wrong 0 mixed 16 not checkable | writers 32000 right 0 wrong | origins 6557 right 0 wrong | branches 2025 right 0 wrong",
+     "seed 36 not optimised: steps 7018 right 0 wrong 0 mixed 30 not checkable | writers 32000 right 0 wrong | origins 7376 right 0 wrong | branches 1922 right 0 wrong"
+    ]
+   },
+   {
+    "title": "what decides what runs, seed and programs 8 40",
+    "ok": true,
+    "seconds": 2.2,
+    "lines": [
+     "seed 8: 80 programs, 7297 blocks, 80985 block and branch pairs, 40 endless loops: 0 blocks wrong"
+    ]
+   },
+   {
+    "title": "what decides what runs, seed and programs 9 40",
+    "ok": true,
+    "seconds": 2.1,
+    "lines": [
+     "seed 9: 80 programs, 6666 blocks, 72745 block and branch pairs, 40 endless loops: 0 blocks wrong"
+    ]
+   }
+  ]
+ },
+ "answers": {
+  "ok": true,
+  "when": "2027-01-01 03:12 UTC",
+  "seconds": 41.8,
+  "total": "490 questions. 171 answers name a key press: 160 change without it, 9 only if more presses are left out, 2 undecided, 0 too far back. 319 name none: 276 stay the same without any key press, 35 change without one, 8 only without several",
+  "parts": [
+   {
+    "title": "program, seed, games snake 1 5",
+    "ok": true,
+    "seconds": 21.1,
+    "lines": [
+     "snake seed 1: 70 questions, ends {\"keys\":30,\"start\":33,\"choice\":5,\"ticks\":2}. 30 name a key press: 24 change without it, 5 only together with others, 1 undecided, 0 too far back. 8 first suspected a press that was then cleared. 40 name no press: 0 had no presses to leave out, 34 stay the same without all of them, 4 change without one single press, 2 only without several. Random pixel changes: 1 of 24. 70 ms each, slowest 412"
+    ]
+   },
+   {
+    "title": "program, seed, games snake 5 5",
+    "ok": true,
+    "seconds": 22,
+    "lines": [
+     "snake seed 5: 70 questions, ends {\"start\":42,\"keys\":27,\"choice\":1}. 27 name a key press: 22 change without it, 4 only together with others, 1 undecided, 0 too far back. 2 first suspected a press that was then cleared. 43 name no press: 0 had no presses to leave out, 43 stay the same without all of them, 0 change without one single press, 0 only without several. Random pixel changes: 2 of 22. 42 ms each, slowest 298"
+    ]
+   },
+   {
+    "title": "program, seed, games snake 3 5",
+    "ok": true,
+    "seconds": 25,
+    "lines": [
+     "snake seed 3: 70 questions, ends {\"start\":47,\"keys\":22,\"ticks\":1}. 22 name a key press: 22 change without it, 0 only together with others, 0 undecided, 0 too far back. 4 first suspected a press that was then cleared. 48 name no press: 0 had no presses to leave out, 48 stay the same without all of them, 0 change without one single press, 0 only without several. Random pixel changes: 0 of 22. 53 ms each, slowest 308"
+    ]
+   },
+   {
+    "title": "program, seed, games snake 11 5",
+    "ok": true,
+    "seconds": 24.4,
+    "lines": [
+     "snake seed 11: 70 questions, ends {\"keys\":22,\"ticks\":3,\"start\":34,\"choice\":11}. 22 name a key press: 22 change without it, 0 only together with others, 0 undecided, 0 too far back. 9 first suspected a press that was then cleared. 48 name no press: 0 had no presses to leave out, 37 stay the same without all of them, 7 change without one single press, 4 only without several. Random pixel changes: 1 of 22. 71 ms each, slowest 571"
+    ]
+   },
+   {
+    "title": "program, seed, games bricks 1 5",
+    "ok": true,
+    "seconds": 11.8,
+    "lines": [
+     "bricks seed 1: 70 questions, ends {\"start\":50,\"keys\":20}. 20 name a key press: 20 change without it, 0 only together with others, 0 undecided, 0 too far back. 0 first suspected a press that was then cleared. 50 name no press: 0 had no presses to leave out, 46 stay the same without all of them, 4 change without one single press, 0 only without several. Random pixel changes: 0 of 20. 29 ms each, slowest 171"
+    ]
+   },
+   {
+    "title": "program, seed, games bricks 4 5",
+    "ok": true,
+    "seconds": 16.3,
+    "lines": [
+     "bricks seed 4: 70 questions, ends {\"ticks\":10,\"start\":54,\"keys\":4,\"choice\":2}. 4 name a key press: 4 change without it, 0 only together with others, 0 undecided, 0 too far back. 3 first suspected a press that was then cleared. 66 name no press: 0 had no presses to leave out, 55 stay the same without all of them, 10 change without one single press, 1 only without several. Random pixel changes: 0 of 4. 36 ms each, slowest 365"
+    ]
+   },
+   {
+    "title": "program, seed, games maze 2 2",
+    "ok": true,
+    "seconds": 19.8,
+    "lines": [
+     "maze seed 2: 28 questions, ends {\"keys\":24,\"choice\":2,\"start\":2}. 24 name a key press: 24 change without it, 0 only together with others, 0 undecided, 0 too far back. 3 first suspected a press that was then cleared. 4 name no press: 0 had no presses to leave out, 0 stay the same without all of them, 3 change without one single press, 1 only without several. Random pixel changes: 17 of 24. 218 ms each, slowest 2474"
+    ]
+   },
+   {
+    "title": "program, seed, games maze 7 2",
+    "ok": true,
+    "seconds": 31.2,
+    "lines": [
+     "maze seed 7: 28 questions, ends {\"keys\":22,\"start\":6}. 22 name a key press: 22 change without it, 0 only together with others, 0 undecided, 0 too far back. 0 first suspected a press that was then cleared. 6 name no press: 0 had no presses to leave out, 1 stay the same without all of them, 5 change without one single press, 0 only without several. Random pixel changes: 18 of 22. 619 ms each, slowest 2568"
+    ]
+   },
+   {
+    "title": "program, seed, games life 1 1",
+    "ok": true,
+    "seconds": 30,
+    "lines": [
+     "life seed 1: 14 questions, ends {\"choice\":14}. 0 name a key press: 0 change without it, 0 only together with others, 0 undecided, 0 too far back. 0 first suspected a press that was then cleared. 14 name no press: 0 had no presses to leave out, 12 stay the same without all of them, 2 change without one single press, 0 only without several. Random pixel changes: 0 of 0. 408 ms each, slowest 814"
+    ]
+   }
+  ]
+ },
+ "layout": {
+  "ok": true,
+  "when": "2027-01-01 03:04 UTC",
+  "seconds": 27.3,
+  "parts": [
+   {
+    "title": "write the layout as GDSII",
+    "ok": true,
+    "seconds": 0.7,
+    "lines": [
+     "because.gds 21.7 MB, 26059 cells"
+    ]
+   },
+   {
+    "title": "and two damaged ones",
+    "ok": true,
+    "seconds": 1,
+    "lines": [
+     "cut: net mul.r1.fa.m2[17], metal 3, at 1069,71",
+     "short: mul.r22.fa.sum[12] touches mul.r22.fa.carry[11], metal 2, at 1203,499"
+    ]
+   },
+   {
+    "title": "KLayout: 40 rules",
+    "ok": true,
+    "seconds": 26.3,
+    "lines": [
+     "[ 25.0 s] drc {'rules': 40, 'violations': 0, 'tool': 'KLayout 0.30.14', 'seconds': 25.0}"
+    ]
+   },
+   {
+    "title": "KLayout: same circuit",
+    "ok": true,
+    "seconds": 15.3,
+    "lines": [
+     "[ 14.0 s] lvs {'match': True, 'cells': 26059, 'transistors': 104236, 'nets': 26127, 'mismatches': 0, 'matched': {'nets': 26133, 'devices': 4, 'cells': 26059}, 'tool': 'KLayout 0.30.14', 'seconds': 14.0}"
+    ]
+   },
+   {
+    "title": "KLayout: a cut wire must be found",
+    "ok": true,
+    "seconds": 17.1,
+    "lines": [
+     "[ 15.9 s] lvs {'match': False, 'cells': 26059, 'transistors': 104236, 'nets': 26128, 'mismatches': 6, 'matched': {'nets': 26132, 'devices': 4, 'cells': 26057}, 'tool': 'KLayout 0.30.14', 'seconds': 15.9}"
+    ]
+   },
+   {
+    "title": "KLayout: a short circuit must be found",
+    "ok": true,
+    "seconds": 17.6,
+    "lines": [
+     "[ 16.4 s] lvs {'match': False, 'cells': 26059, 'transistors': 104236, 'nets': 26126, 'mismatches': 5, 'matched': {'nets': 26131, 'devices': 4, 'cells': 26056}, 'tool': 'KLayout 0.30.14', 'seconds': 16.4}"
+    ]
+   }
+  ]
+ },
+ "page": {
+  "ok": true,
+  "when": "2027-01-01 08:05 UTC",
+  "seconds": 37,
+  "parts": [
+   {
+    "title": "build the single file",
+    "ok": true,
+    "seconds": 0.1,
+    "lines": [
+     "because.html: 0.94 MB, 13 modules (hdl.js, cpu.js, layout.js, palette.js, render.js, sim.js, cc.js, history.js, why.js, tell.js, gates.js, worker.js, app.js)"
+    ]
+   },
+   {
+    "title": "the page in Chrome (needs Playwright)",
+    "ok": true,
+    "seconds": 37,
+    "lines": [
+     "72 checks right, 0 wrong"
+    ]
+   },
+   {
+    "title": "the single file, from disk",
+    "ok": true,
+    "seconds": 34.9,
+    "lines": [
+     "63 checks right, 0 wrong"
+    ]
+   }
+  ]
+ },
+ "proof": {
+  "ok": true,
+  "when": "2027-01-01 03:06 UTC",
+  "seconds": 106.3,
+  "parts": [
+   {
+    "title": "riscv-formal, and the proof for programs of any length",
+    "ok": true,
+    "seconds": 106.3,
+    "lines": [
+     "riscv-formal instructions    37/37 pass, second engine 37/37, slowest 1.55 s",
+     "riscv-formal consistency      7/8 pass, 1 not applicable, second engine 8/8, slowest 5.75 s",
+     "any state (unbounded)         8/8 pass, second engine 8/8, slowest 1.86 s",
+     "multiplier                    1/1 pass, slowest 1.18 s",
+     "storage                       2/2 pass, slowest 0.11 s",
+     "model = simulator             1/1 pass, slowest 3.52 s",
+     "mutants                      25/26 caught, 1 proved harmless, 0 escaped; riscv-formal also fails on 5 of 5 broken chips tried",
+     "PROVED  56/57 checks passed, 1 not applicable, 1261 assertions, in 105.5 s -> verify/results/formal.json"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ask any pixel why</title>
+<meta name="claude:search" content="A small simulated computer that explains itself. Play Snake, Bricks, a 3D maze, Mandelbrot or Life, then click any dot on its screen to see why it has that colour, step by step, back to the key that was pressed. The past is then replayed without that key to test the answer. Its chip, built from 26,059 NAND gates, is drawn beside it and lights up as it works. Also known as a time travel debugger, a CPU visualiser or a causal debugger.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Recursive:slnt,wght,CASL,CRSV,MONO@-15..0,300..1000,0..1,0..1,0..1&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<main id="app">
+  <header id="intro">
+    <h1>Ask any pixel why</h1>
+    <p id="lead">Here is a small computer that lives inside a web page and can explain itself. It is running <span id="what">Snake</span>. Play, then pick any dot on its screen to find out why it looks that way. Below is its chip at work: 26,059 copies of one tiny on-off switch, wired together.</p>
+  </header>
+
+  <section id="machine" aria-label="The small computer">
+    <div id="programs" role="group" aria-label="Programs"></div>
+    <div id="monitor">
+      <canvas id="screen" width="128" height="96" tabindex="0" role="img" aria-label="The small computer's screen, 128 by 96 pixels"></canvas>
+      <div id="hover" hidden></div><div id="mark" hidden></div>
+      <p id="stopped" hidden></p>
+      <button id="focus" type="button" hidden>Click here to steer with the arrow keys</button>
+    </div>
+    <div id="time">
+      <button id="play" type="button" aria-label="Pause"><svg viewBox="0 0 20 20" aria-hidden="true"><path id="playicon" d="M5 3h4v14H5zM11 3h4v14h-4z"/></svg></button>
+      <div id="track"><canvas id="marks"></canvas><input id="scrub" type="range" min="0" max="1" value="1" aria-label="Go back in time"></div>
+      <output id="when">now</output>
+    </div>
+    <div id="keys" role="group" aria-label="Arrow keys">
+      <button type="button" data-key="1" aria-label="Left arrow"><svg viewBox="0 0 20 20"><path d="M13 4v12L5 10z"/></svg></button>
+      <button type="button" data-key="4" aria-label="Up arrow"><svg viewBox="0 0 20 20"><path d="M4 13h12L10 5z"/></svg></button>
+      <button type="button" data-key="8" aria-label="Down arrow"><svg viewBox="0 0 20 20"><path d="M4 7h12l-6 8z"/></svg></button>
+      <button type="button" data-key="2" aria-label="Right arrow"><svg viewBox="0 0 20 20"><path d="M7 4v12l8-6z"/></svg></button>
+    </div>
+  </section>
+
+  <div id="side">
+    <section id="why" aria-live="polite"></section>
+    <section id="steps" hidden></section>
+  </div>
+
+  <section id="chipbox" aria-label="The chip">
+    <canvas id="chip"></canvas>
+    <div id="names" aria-hidden="true"></div>
+    <div id="tip" hidden></div>
+    <div id="foot">
+      <p id="note"></p>
+      <div id="tools">
+        <button id="slow" type="button"><span class="long">Watch one tick in slow motion</span><span class="short">Slow motion</span><span class="stop">Stop slow motion</span></button>
+        <button id="whole" type="button">Whole chip</button>
+        <button id="in" type="button" aria-label="Zoom in">+</button>
+        <button id="out" type="button" aria-label="Zoom out">&minus;</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<section id="code" aria-label="The program" hidden>
+  <div id="codebar"><h2>The program</h2><button id="run" type="button">Run it</button><button id="undo" type="button">Undo my changes</button><button id="closecode" type="button">Close</button></div>
+  <p id="error" role="alert" hidden></p>
+  <div id="editor"><div id="lines" aria-hidden="true"></div><div id="paper"><div id="bar" hidden></div><pre id="ink" aria-hidden="true"></pre><textarea id="source" spellcheck="false" autocomplete="off" autocapitalize="off" wrap="off" aria-label="C source code"></textarea></div></div>
+</section>
+
+<dialog id="proof" aria-labelledby="prooftitle"><div id="proofhead"><h2 id="prooftitle">How it was checked</h2><button id="closeproof" type="button">Close</button></div><div id="proofbody">
+  <p>The small computer on this page was made from scratch, from its chip to the part that answers your questions. That leaves plenty of room for mistakes, so most of it was checked with tools made by other people. Each part starts with the short version. The details are in grey.</p>
+  <dl>
+    <div><dt>The chip</dt><dd><b>It calculates correctly.</b> Chips follow a rule book that says what each instruction must do. This one follows RISC-V, which real chips use too, and there is a mathematical proof that it keeps to it for every basic instruction and the four multiplications.<span>The building block is the NAND gate, a switch with two inputs that is off only when both inputs are on. Of the 45 checks taken from riscv-formal, 44 pass. The other one is about finishing instructions out of order, which this chip never does. Twelve more, written for this chip, cover the multiplier and the storage cells and extend the proof to programs of any length.</span><span>It also passes 45 official RISC-V test programs. Six are left out: four need a divide instruction, which this chip leaves to software, and two need unaligned or self-changing memory access. The 128 KB of memory sits beside the chip. It is not made of gates and not part of the proof.</span></dd></div>
+    <div><dt>The drawing</dt><dd><b>It is a real plan of the chip, not an illustration.</b> KLayout, a tool chip designers use, worked out the circuit from the drawn shapes alone and found exactly the one that runs here.<span>That is 104,236 transistors in all. KLayout also found no violation of 40 spacing and width rules. They are typical rules, not those of a particular factory, and no such chip has been made.</span></dd></div>
+    <div><dt>The translator</dt><dd><b>It translates programs faithfully.</b> The games are written in C, a language for people. A compiler turns them into instructions for the chip. On 10,000 random programs it agreed every time with Clang, a compiler used all over the world.<span>Each program was compiled twice, with and without the optimiser, and run on the gates.</span></dd></div>
+    <div><dt>The answers</dt><dd><b>They are tested while you read them.</b> If the answer names a key you pressed, the page replays the past without that key press. If nothing changes, the answer says so or looks for another reason. Where no key is named, all your recent key presses are left out instead. A press from too long ago is not tested, and the page says that too.<span>In random games, 171 of 490 questions were answered with a key press. Leaving it out changed the pixel 160 times. Another 9 times it took several presses together, and twice nothing that was tried made a difference. Of the answers that named no key, 43 turned out to depend on key presses after all. The page says so each time.</span><span>Separately, 75,240 steps in random programs were worked out again from the program text. None was wrong.</span></dd></div>
+    <div><dt>The colours</dt><dd><b>They show a sample of what the chip is doing.</b> The stronger a wire’s colour, the more often it switched on or off.<span>The sample is up to 160 ticks of the chip’s clock for each picture on the screen. Slow motion counts every gate as equally fast, with a little extra for long wires. A real chip would differ.</span></dd></div>
+  </dl>
+</div></dialog>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>

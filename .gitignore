@@ -1,0 +1,7 @@
+.venv/
+third_party/
+node_modules/
+__pycache__/
+# made by the commands in README.md
+build/pnr.exe
+build/rvtests/

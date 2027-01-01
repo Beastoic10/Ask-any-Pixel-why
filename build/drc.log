@@ -1,0 +1,41 @@
+[ 19.7 s] ok   poly at least 0.3 um wide: 0 
+[ 19.7 s] ok   poly at least 0.5 um apart: 0 
+[ 19.7 s] ok   ndiff at least 1.4 um wide: 0 
+[ 19.7 s] ok   ndiff at least 0.4 um apart: 0 
+[ 19.7 s] ok   pdiff at least 2.1 um wide: 0 
+[ 19.7 s] ok   pdiff at least 0.4 um apart: 0 
+[ 19.7 s] ok   m1 at least 0.5 um wide: 0 
+[ 19.7 s] ok   m1 at least 0.3 um apart: 0 
+[ 19.7 s] ok   m2 at least 0.5 um wide: 0 
+[ 19.7 s] ok   m2 at least 0.5 um apart: 0 
+[ 19.7 s] ok   m3 at least 0.5 um wide: 0 
+[ 19.7 s] ok   m3 at least 0.5 um apart: 0 
+[ 19.7 s] ok   m4 at least 0.5 um wide: 0 
+[ 19.7 s] ok   m4 at least 0.5 um apart: 0 
+[ 19.7 s] ok   m5 at least 0.5 um wide: 0 
+[ 19.7 s] ok   m5 at least 0.5 um apart: 0 
+[ 19.7 s] ok   contact is exactly 0.3 x 0.3 um: 0 
+[ 19.7 s] ok   contact at least 0.4 um apart: 0 
+[ 19.7 s] ok   via1 is exactly 0.3 x 0.3 um: 0 
+[ 19.7 s] ok   via1 at least 0.4 um apart: 0 
+[ 19.7 s] ok   via2 is exactly 0.3 x 0.3 um: 0 
+[ 19.7 s] ok   via2 at least 0.4 um apart: 0 
+[ 19.7 s] ok   via3 is exactly 0.3 x 0.3 um: 0 
+[ 19.7 s] ok   via3 at least 0.4 um apart: 0 
+[ 19.7 s] ok   via4 is exactly 0.3 x 0.3 um: 0 
+[ 19.7 s] ok   via4 at least 0.4 um apart: 0 
+[ 19.7 s] ok   m1 covers via1 by 0.1 um: 0 
+[ 19.7 s] ok   m2 covers via1 by 0.1 um: 0 
+[ 19.7 s] ok   m2 covers via2 by 0.1 um: 0 
+[ 19.7 s] ok   m3 covers via2 by 0.1 um: 0 
+[ 19.7 s] ok   m3 covers via3 by 0.1 um: 0 
+[ 19.7 s] ok   m4 covers via3 by 0.1 um: 0 
+[ 19.7 s] ok   m4 covers via4 by 0.1 um: 0 
+[ 19.7 s] ok   m5 covers via4 by 0.1 um: 0 
+[ 19.7 s] ok   metal 1 covers contacts by 0.1 um: 0 
+[ 19.7 s] ok   every contact lands on diffusion or poly: 0 
+[ 19.7 s] ok   contact to gate at least 0.2 um: 0 
+[ 19.7 s] ok   poly passes the diffusion by 0.3 um: 0 
+[ 19.7 s] ok   pdiff inside nwell by 0.5 um up and down: 0 
+[ 19.7 s] ok   ndiff outside nwell: 0 
+[ 19.7 s] drc {'rules': 40, 'violations': 0, 'tool': 'KLayout 0.30.14', 'seconds': 19.7}

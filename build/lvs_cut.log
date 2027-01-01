@@ -1,0 +1,7 @@
+[  1.5 s] transistors found
+[  7.7 s] wiring followed
+[  7.8 s] extracted 26059 cells of 4 transistors, 26128 nets
+[  7.8 s] devices outside cells: 0
+[  8.4 s] labels shorted together: []
+[ 13.1 s] compare: DIFFERENT {'nets': 26132, 'devices': 4, 'cells': 26057} [('net', '$635', 'n13745', ''), ('net', '$534', None, ''), ('cell', '$1840', None, ''), ('cell', '$1885', None, ''), ('cell', None, 'X13745', ''), ('cell', None, 'X13777', '')]
+[ 13.3 s] lvs {'match': False, 'cells': 26059, 'transistors': 104236, 'nets': 26128, 'mismatches': 6, 'matched': {'nets': 26132, 'devices': 4, 'cells': 26057}, 'tool': 'KLayout 0.30.14', 'seconds': 13.3}

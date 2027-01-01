@@ -1,0 +1,13 @@
+anneal: 5290 movable cells, wire length 1323317 -> 985011  (1.9 s)
+route: 26125 nets, half-perimeter 985011, 4 threads
+  round   1:  26125 nets rerouted,   60282 overlaps, 0 unreachable, 0 s
+  round   2:  14564 nets rerouted,   20418 overlaps, 0 unreachable, 0 s
+  round   3:   9519 nets rerouted,    6745 overlaps, 0 unreachable, 1 s
+  round   4:   3109 nets rerouted,    2961 overlaps, 0 unreachable, 1 s
+  round   5:    867 nets rerouted,    1936 overlaps, 0 unreachable, 1 s
+  round   6:    263 nets rerouted,      41 overlaps, 0 unreachable, 1 s
+  round   7:     44 nets rerouted,       8 overlaps, 0 unreachable, 1 s
+  round   8:      8 nets rerouted,       3 overlaps, 0 unreachable, 1 s
+  round   9:      4 nets rerouted,       1 overlaps, 0 unreachable, 1 s
+  round  10:      2 nets rerouted,       0 overlaps, 0 unreachable, 1 s
+done: wire 1068309 tracks, 125102 segments, 98977 vias, 0 overlaps left, 24961786 nodes searched, 1 s

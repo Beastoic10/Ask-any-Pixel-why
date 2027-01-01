@@ -1,0 +1,1448 @@
+{
+ "netlist": {
+  "sha256": "84b7da5440850fe4a05b3e5c37b33cbb8d849ee6723cec67c6c0a485113731d4",
+  "gates": 26059,
+  "latches": 1091,
+  "discipline": {
+   "two_input_nands_only": true,
+   "latch_cells_are_the_4_nand_cell": 1091,
+   "latches_whose_two_enable_pins_sit_on_different_buffers": 1084,
+   "acyclic_between_latches": true,
+   "masters_open_iff_clk_low": 69,
+   "slaves_shut_while_clk_low_and_enables_and_data_held_by_masters_while_high": 1022,
+   "clock_feeds_latch_enables_only": true,
+   "trap_ignores_read_data": true
+  }
+ },
+ "totals": {
+  "mode": "full",
+  "checks": 57,
+  "passed": 56,
+  "not_applicable": 1,
+  "errors": 0,
+  "assertions": 1261,
+  "confirmed_by_second_engine": 53,
+  "second_engine_timeouts": 0,
+  "mutants": 26,
+  "mutants_caught": 25,
+  "mutants_harmless": 1,
+  "mutants_escaped": 0,
+  "riscv_formal_also_fails_on": "5 of 5 broken chips tried",
+  "seconds": 105.5,
+  "status": "PROVED"
+ },
+ "tools": {
+  "riscv-formal": "c992aa61fdfe (unmodified)",
+  "yowasp-yosys": "0.72.0.0.post1310",
+  "yowasp-boolector": "3.2.3.6.post31.dev0",
+  "python-sat": "1.9.dev28",
+  "z3-solver": "5.5.0.0"
+ },
+ "checks": [
+  {
+   "name": "riscv-formal/insn_add",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 1.31,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.73
+   }
+  },
+  {
+   "name": "riscv-formal/insn_addi",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.85,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.89
+   }
+  },
+  {
+   "name": "riscv-formal/insn_and",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.29,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.73
+   }
+  },
+  {
+   "name": "riscv-formal/insn_andi",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.3,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.8
+   }
+  },
+  {
+   "name": "riscv-formal/insn_auipc",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.33,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 10,
+    "not_in_this_check": 19,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.59
+   }
+  },
+  {
+   "name": "riscv-formal/insn_beq",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.72,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.12
+   }
+  },
+  {
+   "name": "riscv-formal/insn_bge",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.61,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.89
+   }
+  },
+  {
+   "name": "riscv-formal/insn_bgeu",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 1.0,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.95
+   }
+  },
+  {
+   "name": "riscv-formal/insn_blt",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 1.11,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.79
+   }
+  },
+  {
+   "name": "riscv-formal/insn_bltu",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.63,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 4.03
+   }
+  },
+  {
+   "name": "riscv-formal/insn_bne",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.88,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.97
+   }
+  },
+  {
+   "name": "riscv-formal/insn_jal",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.51,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 10,
+    "not_in_this_check": 19,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.98
+   }
+  },
+  {
+   "name": "riscv-formal/insn_jalr",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.75,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.54
+   }
+  },
+  {
+   "name": "riscv-formal/insn_lb",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.47,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 16,
+    "not_in_this_check": 13,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.34
+   }
+  },
+  {
+   "name": "riscv-formal/insn_lbu",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.67,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 16,
+    "not_in_this_check": 13,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.68
+   }
+  },
+  {
+   "name": "riscv-formal/insn_lh",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.61,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 16,
+    "not_in_this_check": 13,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.73
+   }
+  },
+  {
+   "name": "riscv-formal/insn_lhu",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 1.11,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 16,
+    "not_in_this_check": 13,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.74
+   }
+  },
+  {
+   "name": "riscv-formal/insn_lui",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.3,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 10,
+    "not_in_this_check": 19,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.57
+   }
+  },
+  {
+   "name": "riscv-formal/insn_lw",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.57,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 16,
+    "not_in_this_check": 13,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.71
+   }
+  },
+  {
+   "name": "riscv-formal/insn_or",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.3,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.6
+   }
+  },
+  {
+   "name": "riscv-formal/insn_ori",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.35,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.47
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sb",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.61,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 21,
+    "not_in_this_check": 8,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.1
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sh",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.6,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 21,
+    "not_in_this_check": 8,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.89
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sll",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.44,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.78
+   }
+  },
+  {
+   "name": "riscv-formal/insn_slli",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.48,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.91
+   }
+  },
+  {
+   "name": "riscv-formal/insn_slt",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.29,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.9
+   }
+  },
+  {
+   "name": "riscv-formal/insn_slti",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.33,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.92
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sltiu",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.32,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.85
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sltu",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.29,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.75
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sra",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.53,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.17
+   }
+  },
+  {
+   "name": "riscv-formal/insn_srai",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.48,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.85
+   }
+  },
+  {
+   "name": "riscv-formal/insn_srl",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.58,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.87
+   }
+  },
+  {
+   "name": "riscv-formal/insn_srli",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.75,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.88
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sub",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 1.55,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.66
+   }
+  },
+  {
+   "name": "riscv-formal/insn_sw",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.68,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 21,
+    "not_in_this_check": 10,
+    "idle_by_design": 6,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.73
+   }
+  },
+  {
+   "name": "riscv-formal/insn_xor",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.37,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 12,
+    "not_in_this_check": 17,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.74
+   }
+  },
+  {
+   "name": "riscv-formal/insn_xori",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.4,
+   "assertions": 33,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 11,
+    "not_in_this_check": 18,
+    "idle_by_design": 8,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.29
+   }
+  },
+  {
+   "name": "riscv-formal/causal",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.52,
+   "assertions": 1,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 1,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 7.7
+   }
+  },
+  {
+   "name": "riscv-formal/hang",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.65,
+   "assertions": 1,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 1,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 10.15
+   }
+  },
+  {
+   "name": "riscv-formal/ill",
+   "depth": 3,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.27,
+   "assertions": 4,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 5,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 4.89
+   }
+  },
+  {
+   "name": "riscv-formal/liveness",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.52,
+   "assertions": 1,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 1,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 9.73
+   }
+  },
+  {
+   "name": "riscv-formal/pc_bwd",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "N/A",
+   "seconds": 0.6,
+   "assertions": 1,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 0,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": [
+     "rvfi_pc_bwd_check.sv:41.6-41.69$0"
+    ]
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 5.52
+   },
+   "note": "tests out-of-order retirement, which a single-cycle chip does not have; pc_fwd and any-state/commit cover the order that does occur"
+  },
+  {
+   "name": "riscv-formal/pc_fwd",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.6,
+   "assertions": 1,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 1,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 5.2
+   }
+  },
+  {
+   "name": "riscv-formal/reg",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 5.75,
+   "assertions": 2,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 2,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 8.61
+   }
+  },
+  {
+   "name": "riscv-formal/unique",
+   "depth": 6,
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.47,
+   "assertions": 1,
+   "solved_steps": 2,
+   "targets": {
+    "reached": 1,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 5.08
+   }
+  },
+  {
+   "name": "any-state/commit",
+   "what": "a clock edge changes the written register and the program counter, and nothing else",
+   "depth": "unbounded (induction, 2 steps)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.9,
+   "assertions": 2,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 2,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.16
+   }
+  },
+  {
+   "name": "any-state/decode",
+   "what": "all 2^32 words: exactly RV32I, FENCE and the four multiplies run, everything else traps and writes nothing",
+   "depth": "unbounded (induction, 1 step)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.07,
+   "assertions": 8,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 8,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.17
+   }
+  },
+  {
+   "name": "any-state/freeze",
+   "what": "after a trap the chip stays where it is",
+   "depth": "unbounded (induction, 2 steps)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.47,
+   "assertions": 2,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 2,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.03
+   }
+  },
+  {
+   "name": "any-state/memory",
+   "what": "loads and stores use the right address, bytes and data, and nothing else touches memory",
+   "depth": "unbounded (induction, 1 step)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.5,
+   "assertions": 9,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 9,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.38
+   }
+  },
+  {
+   "name": "any-state/mul",
+   "what": "multiply instructions write the output of the multiplier",
+   "depth": "unbounded (induction, 1 step)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.16,
+   "assertions": 1,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 1,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 2.21
+   }
+  },
+  {
+   "name": "any-state/pc",
+   "what": "every instruction continues at the right address",
+   "depth": "unbounded (induction, 1 step)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.79,
+   "assertions": 2,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 2,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 3.57
+   }
+  },
+  {
+   "name": "any-state/read",
+   "what": "both read ports return the addressed register, and 0 for x0",
+   "depth": "unbounded (induction, 1 step)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 0.0,
+   "assertions": 2,
+   "solved_steps": 0,
+   "targets": {
+    "reached": 2,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 2.87
+   }
+  },
+  {
+   "name": "any-state/result",
+   "what": "every RV32I instruction writes the right value to the right register",
+   "depth": "unbounded (induction, 1 step)",
+   "tool": "yosys + bmc.py (CaDiCaL)",
+   "status": "PASS",
+   "seconds": 1.86,
+   "assertions": 2,
+   "solved_steps": 1,
+   "targets": {
+    "reached": 2,
+    "not_in_this_check": 0,
+    "idle_by_design": 0,
+    "never_reached": []
+   },
+   "second": {
+    "tool": "yosys-smtbmc + Boolector",
+    "status": "PASS",
+    "seconds": 5.39
+   }
+  },
+  {
+   "name": "multiplier",
+   "what": "MUL, MULH, MULHSU, MULHU are the exact 64-bit products",
+   "tool": "mul.py (exhaustive cells + exact algebra) + z3",
+   "depth": "unbounded (combinational)",
+   "status": "PASS",
+   "detail": {
+    "operand_lemmas": 66,
+    "cells_checked_exhaustively": 1088,
+    "terms_cancelled": 3200,
+    "final_adder": "z3 unsat",
+    "output_lemmas": 32,
+    "random_products_checked": 410,
+    "seconds": 1.13
+   },
+   "seconds": 1.18
+  },
+  {
+   "name": "storage/clock-tree",
+   "what": "no latch input moves while its latch closes, one delay per gate",
+   "tool": "latch.py (static timing)",
+   "depth": "all paths",
+   "status": "PASS",
+   "detail": {
+    "clock_gates": 32,
+    "races": {
+     "both enable pins of a cell fall together": {
+      "count": 1091,
+      "launch": 7,
+      "capture": 6,
+      "at": "pc.pc[0]"
+     },
+     "masters shut before new register values arrive": {
+      "count": 69,
+      "launch": 8,
+      "capture": 5,
+      "at": "rf.wr.rd[0]"
+     },
+     "registers shut before the masters change": {
+      "count": 1022,
+      "launch": 7,
+      "capture": 6,
+      "at": "pc.pc[0]"
+     },
+     "clock gates shut before their select lines change": {
+      "count": 32,
+      "launch": 7,
+      "capture": 2,
+      "at": "pc.ck~"
+     }
+    },
+    "tolerated_delay_spread": 1.17
+   },
+   "seconds": 0.11
+  },
+  {
+   "name": "storage/latch",
+   "what": "four cross-coupled NANDs are a transparent latch for any gate delays",
+   "tool": "latch.py (explicit-state, exhaustive)",
+   "depth": "unbounded (all 128 states)",
+   "status": "PASS",
+   "detail": {
+    "stable_states": 6,
+    "input_changes_explored": 12,
+    "settles_within_gate_delays": 4,
+    "hazard_on_opening": "q may dip while settling if d = q = 1 and s~ is slower than r~ and qn together",
+    "while_open": "ends with q = d from every internal state, however d moved before",
+    "losing_data_when_enables_split": [
+     "s~ first, d=1"
+    ],
+    "safe_if": "er falls before the s~ gate answers the fall of es (skew < one gate delay)",
+    "opening_with_split_enables": "always ends with q = d",
+    "setup_violations_that_misbehave": 9
+   },
+   "seconds": 0.0
+  },
+  {
+   "name": "model = simulator",
+   "what": "the proved model and src/sim.js agree on every pin and register bit",
+   "tool": "replay.py",
+   "depth": 400,
+   "status": "PASS",
+   "detail": {
+    "status": "PASS",
+    "cycles": 400,
+    "bits_compared": 512400
+   },
+   "seconds": 3.52
+  }
+ ],
+ "mutants": [
+  {
+   "mutant": 0,
+   "module": "wb",
+   "change": "wb.rd.p[4]: wb.lui[4] -> wb.rd.s~",
+   "caught_by": "any-state: if (spec_rd_addr != 0) assert (rd_data == spec_rd_wdata);",
+   "riscv_formal": {
+    "check": "riscv-formal/insn_jalr",
+    "status": "FAIL",
+    "second": "FAIL"
+   },
+   "status": "CAUGHT",
+   "seconds": 21.16
+  },
+  {
+   "mutant": 1,
+   "module": "mul.r30",
+   "change": "mul.r30.fa.q2[27]: mul.r30.fa.m2[27] -> dec.legal10[3]",
+   "caught_by": "multiplier: no net carries s(30,27), e.g. MULHSU 0x7b7fec4b, 0x53c69b0a gives 0x266a4958 instead of 0x286a4958",
+   "status": "CAUGHT",
+   "seconds": 1.1
+  },
+  {
+   "mutant": 2,
+   "module": "rf.x3",
+   "change": "rf.x3.a.q[17]: rf.x3.a.s -> rf.x14.b[1]",
+   "caught_by": "any-state: assert (rs1 == x_rs1);",
+   "riscv_formal": {
+    "check": "riscv-formal/reg",
+    "status": "FAIL",
+    "second": "FAIL"
+   },
+   "status": "CAUGHT",
+   "seconds": 25.03
+  },
+  {
+   "mutant": 3,
+   "module": "mul.r23",
+   "change": "mul.r23.fa.p2[4]: mul.r23.fa.m2[4] -> mul.r23.fa.x[4]",
+   "caught_by": "multiplier: no net carries s(23,4), e.g. MUL 0xfa6672cd, 0xa72ed508 gives 0x648e2768 instead of 0x6c8e2768",
+   "status": "CAUGHT",
+   "seconds": 1.05
+  },
+  {
+   "mutant": 4,
+   "module": "pc.add",
+   "change": "pc.add.tgt.u2.G~[19]: pc.add.tgt.u2.G[19] -> rf.x28.a.q[4]",
+   "caught_by": "any-state: if (ok && !spec_trap) assert ({next_pc, 2'b00} == spec_pc_wdata);",
+   "riscv_formal": {
+    "check": "riscv-formal/insn_bgeu",
+    "status": "FAIL",
+    "second": "FAIL"
+   },
+   "status": "CAUGHT",
+   "seconds": 23.03
+  },
+  {
+   "mutant": 5,
+   "module": "mul.r29",
+   "change": "mul.r29.fa.q1[21]: mul.r29.fa.m1[21] -> pc.ctl.badjump",
+   "caught_by": "multiplier: no net carries s(29,21), e.g. MULH 0xc4653cde, 0xa9fda2ef gives 0x140a8a6e instead of 0x14068a6e",
+   "status": "CAUGHT",
+   "seconds": 1.09
+  },
+  {
+   "mutant": 6,
+   "module": "rf.x4",
+   "change": "rf.x4.a.p[22]: rf.x2.a[22] -> rf.x4.drv.n[1]",
+   "caught_by": "any-state: assert (rs1 == x_rs1);",
+   "riscv_formal": {
+    "check": "riscv-formal/reg",
+    "status": "FAIL",
+    "second": "FAIL"
+   },
+   "status": "CAUGHT",
+   "seconds": 28.43
+  },
+  {
+   "mutant": 7,
+   "module": "mul.r2",
+   "change": "mul.r2.fa.sum[14]: mul.r2.fa.q2[14] -> pc.ctl.n2.q[14]",
+   "caught_by": "multiplier: no net carries s(2,14), e.g. MUL 0xf8f659ac, 0x9efac292 gives 0x666c7c18 instead of 0x666b7c18",
+   "status": "CAUGHT",
+   "seconds": 1.1
+  },
+  {
+   "mutant": 8,
+   "module": "rf.x7",
+   "change": "rf.x7.b.p[31]: rf.x7.drv.n[1] -> rf.x26.drv.n~",
+   "caught_by": "any-state: assert (rs2 == x_rs2);",
+   "riscv_formal": {
+    "check": "riscv-formal/reg",
+    "status": "FAIL",
+    "second": "FAIL"
+   },
+   "status": "CAUGHT",
+   "seconds": 27.4
+  },
+  {
+   "mutant": 9,
+   "module": "mul.r27",
+   "change": "mul.r27.fa.m2[8]: mul.r26.fa.carry[8] -> mul.r27.fa.x[8]",
+   "caught_by": "multiplier: no net carries s(27,8), e.g. MULH 0xffffffff, 0xd25f954 gives 0xfffffff7 instead of 0xffffffff",
+   "status": "CAUGHT",
+   "seconds": 1.07
+  },
+  {
+   "mutant": 10,
+   "module": "rf.x14",
+   "change": "rf.x14.b[31]: rf.x14.b.p[31] -> rf.x28.b[31]",
+   "caught_by": "any-state: assert (rs2 == x_rs2);",
+   "status": "CAUGHT",
+   "seconds": 9.99
+  },
+  {
+   "mutant": 11,
+   "module": "mul.r10",
+   "change": "mul.r10.fa.x[0]: mul.r10.fa.p1[0] -> rf.x1.b[30]",
+   "caught_by": "multiplier: multiplier depends on rf.x1.q[30]",
+   "status": "CAUGHT",
+   "seconds": 0.34
+  },
+  {
+   "mutant": 12,
+   "module": "pc.add",
+   "change": "pc.add.tgt.sum.q[24]: pc.add.tgt.d1.t[24] -> pc.add.tgt.d8.G[23]",
+   "caught_by": "any-state: if (ok && !spec_trap) assert ({next_pc, 2'b00} == spec_pc_wdata);",
+   "status": "CAUGHT",
+   "seconds": 11.34
+  },
+  {
+   "mutant": 13,
+   "module": "mul.r6",
+   "change": "mul.r6.fa.p1[9]: mul.r6.pp[9] -> mul.r21.pp[9]",
+   "caught_by": "multiplier: no net carries s(6,9), e.g. MUL 0x843baee9, 0x1032888d gives 0x434d9e55 instead of 0x434d1e55",
+   "status": "CAUGHT",
+   "seconds": 1.11
+  },
+  {
+   "mutant": 14,
+   "module": "pc.ctl",
+   "change": "pc.ctl.n1[3]: pc.ctl.n1.p[3] -> rf.x12.b[13]",
+   "caught_by": "any-state: if (is_fence || is_mul) assert ({next_pc, 2'b00} == pc + 4);",
+   "status": "CAUGHT",
+   "seconds": 9.78
+  },
+  {
+   "mutant": 15,
+   "module": "mul.r13",
+   "change": "mul.r13.fa.q1[10]: mul.r13.fa.m1[10] -> mul.r12.fa.sum[11]",
+   "caught_by": "multiplier: no net carries s(13,10), e.g. MUL 0xf8f659ac, 0x9efac292 gives 0x66eb7c18 instead of 0x666b7c18",
+   "status": "CAUGHT",
+   "seconds": 1.05
+  },
+  {
+   "mutant": 16,
+   "module": "lsu",
+   "change": "lsu.h[0]: lsu.h.p[0] -> alu.add.add.sum[30]",
+   "caught_by": "any-state: if (spec_rd_addr != 0) assert (rd_data == spec_rd_wdata);",
+   "status": "CAUGHT",
+   "seconds": 10.21
+  },
+  {
+   "mutant": 17,
+   "module": "mul.r24",
+   "change": "mul.r24.fa.m1[17]: mul.r23.fa.sum[18] -> alu.add.add.k4.G[10]",
+   "caught_by": "multiplier: no net carries s(24,17), e.g. MULHSU 0x37bac233, 0x80e31b0 gives 0x1c0eb19 instead of 0x1c0ed19",
+   "status": "CAUGHT",
+   "seconds": 1.04
+  },
+  {
+   "mutant": 18,
+   "module": "pc.add",
+   "change": "pc.add.tgt.sum.q[4]: pc.add.tgt.d1.t[4] -> pc.add.tgt.u2.G[3]",
+   "caught_by": "any-state: if (ok && !spec_trap) assert ({next_pc, 2'b00} == spec_pc_wdata);",
+   "status": "CAUGHT",
+   "seconds": 10.15
+  },
+  {
+   "mutant": 19,
+   "module": "mul.r19",
+   "change": "mul.r19.fa.carry[30]: mul.r19.fa.m1[30] -> mul.r25.fa.m1[13]",
+   "caught_by": "multiplier: no net carries c(19,30), e.g. MULHU 0x491961a1, 0x687dd512 gives 0x1dd23de5 instead of 0x1dd63de5",
+   "status": "CAUGHT",
+   "seconds": 1.14
+  },
+  {
+   "mutant": 20,
+   "module": "rf.x1",
+   "change": "rf.x1.b[30]: rf.x1.b.q[30] -> rf.x16.b.q[0]",
+   "not_caught_because": "identical",
+   "status": "HARMLESS",
+   "seconds": 23.93
+  },
+  {
+   "mutant": 21,
+   "module": "mul.r2",
+   "change": "mul.r2.fa.p2[7]: mul.r2.fa.m2[7] -> mul.r2.fa.x[7]",
+   "caught_by": "multiplier: no net carries s(2,7), e.g. MUL 0xf8f659ac, 0x9efac292 gives 0x666b7a18 instead of 0x666b7c18",
+   "status": "CAUGHT",
+   "seconds": 1.03
+  },
+  {
+   "mutant": 22,
+   "module": "rf.x28",
+   "change": "rf.x28.a[19]: rf.x28.a.q[19] -> rf.x11.b[20]",
+   "caught_by": "any-state: assert (rs1 == x_rs1);",
+   "status": "CAUGHT",
+   "seconds": 9.38
+  },
+  {
+   "mutant": 23,
+   "module": "mul.r25",
+   "change": "mul.r25.fa.x[6]: mul.r25.fa.q1[6] -> alu.add.add.sum.m[6]",
+   "caught_by": "multiplier: no net carries s(25,6), e.g. MUL 0xb1330c3f, 0xffffffff gives 0xceccf3c1 instead of 0x4eccf3c1",
+   "status": "CAUGHT",
+   "seconds": 1.1
+  },
+  {
+   "mutant": 24,
+   "module": "rf.x5",
+   "change": "rf.x5.en~: wrong register select rf.wr.sel[12]",
+   "caught_by": "any-state: assert (x_r == (q_wa == r && r != 0 ? q_rd : q_x));",
+   "status": "CAUGHT",
+   "seconds": 13.69
+  },
+  {
+   "mutant": 25,
+   "module": "rf.x20",
+   "change": "rf.x20.q[7]: latch without feedback",
+   "caught_by": "structure check: latch rf.x20.q[7] is not the 4-NAND cell",
+   "status": "CAUGHT",
+   "seconds": 0.15
+  }
+ ],
+ "errors": [],
+ "assumptions": [
+  "Storage cells are modelled as latches. storage/latch proves this for one cell if D holds still while EN falls, both enable pins fall within one gate delay of each other, and the cell settles between changes.",
+  "storage/clock-tree shows that the clock tree keeps those promises when every gate takes the same time; see tolerated_delay_spread for the margin. Each clock phase must be long enough for all gates to settle.",
+  "The pins reset, idata and rdata are stable around the rising clock edge. Memory itself is outside the chip and not part of the proof.",
+  "After a trap the chip counts as halted: it repeats the trap as long as memory returns the same word.",
+  "The memory is addressed by daddr[31:2], returns whole words and honours the byte strobes.",
+  "Trusted: Yosys, the solvers, the riscv-formal instruction models, and the scripts in this folder."
+ ],
+ "rerun": ".venv/Scripts/python verify/formal/run.py"
+}

@@ -1,0 +1,14 @@
+{
+ "match": true,
+ "cells": 26059,
+ "transistors": 104236,
+ "nets": 26127,
+ "mismatches": 0,
+ "matched": {
+  "nets": 26133,
+  "devices": 4,
+  "cells": 26059
+ },
+ "tool": "KLayout 0.30.14",
+ "seconds": 14.0
+}

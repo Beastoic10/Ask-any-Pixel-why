@@ -20,12 +20,6 @@ at work, down to single wires.
 - The page simulates those gates. There is no processor emulator in it.
 - The programs are compiled in the page, by a C compiler in this folder. You can change them.
 
-## Open it
-
-- **`because.html`**: double-click it. The whole page is in this one file. It works without a
-  network, in a plainer typeface.
-- **Online**: https://claude.ai/artifact/Q8h3hH7azeqafoBJhApxNd (private until its owner shares it)
-- **While working on it**: `node web/serve.mjs`, then open http://127.0.0.1:8123
 
 It needs a browser with WebAssembly, and WebGL2 for the drawing of the chip. It was tested in Chrome 159,
 Edge 159 and Firefox 162, the first two automatically.
